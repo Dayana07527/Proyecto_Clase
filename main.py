@@ -1,0 +1,1 @@
+integrantes = "Dayana Alejandra Ruíz Martínez", "Sandra Stephanie Vasquez Aguilar", "Camila Elizabeth Benitez Velasco", "Andrea Nahomy Hernandéz Salinas", "Karen Raquel Olmedo Rodriguéz"
